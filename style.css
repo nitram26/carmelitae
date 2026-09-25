@@ -1,0 +1,106 @@
+/* Estilos generales */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Georgia, serif; }
+
+
+body {
+    background-color: #f8f4ed;
+    color:  #2c2416;
+    line-height: 1.7;
+    padding: 0 1rem;
+     margin-left:1.5em ;
+}
+
+/* /////////////////////////////////////// */
+.container{
+  display: flex;
+  position: fixed;
+  border: 5px double rgb(247, 241, 241);
+  background-color: rgb(91, 9, 9);
+  width: 95%;
+  border-radius: 15px;
+  color: white;
+  font-size: 1.5em; 
+  margin: -0.4em;
+  margin-top: 0.5em;
+} 
+/* ///header///////////////////////////////////// */
+.init{
+  margin-top: 2em;
+  border: 4px double brown;
+  width: 10em;
+  text-align: center;
+}
+.logo{
+  margin: 1em;
+}
+.nombre{
+  color: aliceblue;
+  margin-top: 1em;
+  margin-left: 1em;
+}
+.nombre:hover{
+  color: yellow;
+}
+.cita{
+  color: rgb(151, 8, 8);
+  font-style: italic;
+  font-size: 1.5em;
+}
+.li{
+  border: 1px solid brown;
+  width: 90%;
+  margin-left: 1em;
+  margin-top: 0.3em;
+  font-size: 1.5em;
+  padding-left: 0.5em;
+}
+
+.li>a{
+  text-decoration: none;
+  color: blue;
+}
+.select{
+  border: brown 1px solid;
+  font-size: 1.2em;
+  width: 90%;
+  margin: 0.3em;
+  padding: 0.2em;
+  margin-left: 1em;
+}
+.ol{
+padding-left: 1em;
+margin-left: 1em;
+}
+.section{
+  padding: 5%;
+  margin-left: -4em;
+}
+.subtitulo{
+  color: darkred;
+  margin-left: 1em;
+}
+/* ///imagen///////////////////////////////////// */
+.img{
+  width: 50px;
+  border-radius: 20px;
+ margin-top: 0.5em;
+}
+/* ///footer///////////////////////////////////// */
+
+.boton{
+  background-color: brown;
+  color: white;
+  margin-left: 40%;
+  width: 9em;
+  height: 2.5em;
+  border-radius: 1em;
+  margin: 1.5em;
+}
+
+.footer{
+  border: peru 4px double;
+  text-align: center;
+  border-radius: 1em;
+  margin: 2em;
+  color: brown;
+}
