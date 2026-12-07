@@ -1,5 +1,9 @@
 /* Estilos generales */
-* { margin: 0; padding: 0; box-sizing: border-box; font-family: Georgia, serif; }
+* { 
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; 
+}
 
 
 body {
@@ -77,7 +81,10 @@ margin-left: 1em;
 }
 .subtitulo{
   color: darkred;
-  margin-left: 1em;
+  margin: 1em;
+  border: 5px double brown;
+  width: 20em;
+  text-align: center;
 }
 /* ///imagen///////////////////////////////////// */
 .img{
@@ -103,4 +110,8 @@ margin-left: 1em;
   border-radius: 1em;
   margin: 2em;
   color: brown;
+}
+/* tabla//////////////////////////////////////////////// */
+.table{
+  border: solid 1px brown;
 }
